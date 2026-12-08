@@ -1,0 +1,41 @@
+PORTFOLIO CLEANUP — REPLACEMENT FILES
+
+1. Back up your existing website folder.
+2. Copy index.html, samples.html, about.html, and portfolio.css into that folder,
+   beside your existing styles.css. Replace index.html and samples.html.
+3. Keep your existing images, PDFs, .nojekyll, styles.css, and script.js.
+   The revised pages use portfolio.css instead of styles.css or script.js.
+4. Open index.html using Live Server and test all three pages.
+5. Upload the four files to the ROOT of your existing GitHub repository.
+   Do not upload the outer portfolio-cleanup folder. Commit the changes.
+
+WHAT CHANGED
+Home: introduction, three featured projects, a collapsed list of broadcasts,
+contact. The baseball link now starts at 16:19 to match your supplied description.
+Writing & Social: all four written samples, two social projects, shorter copy.
+Social players load on click. Keep the direct links as a fallback.
+About & Experience: short biography, two photos, job list, collapsed references.
+Reference telephone and email links now match their visible contact details.
+
+EDITING
+Change colors at the top of portfolio.css.
+Each project is an <article class="card"> block. Copy a complete block to add one.
+Writing: replace the <div class="cover">...</div> with an <img> if you have a photo.
+Example: <img src="images/birdwatching.jpg" alt="Birdwatching in Utah" loading="lazy">
+For each Reel you can add a screenshot inside its <button class="reel-load ...">:
+<img class="reel-poster" src="images/reel-preview.jpg" alt="">
+Keep the existing play symbol and label inside that button.
+
+IMAGES AND LINKS
+This package does not include your existing photos or PDFs. Keep their locations.
+Birdwatching and newsletter use designed text covers; no new photos are invented.
+Two writing thumbnails load from Elevation Change. For durable local copies,
+download images you are authorized to use into images and change the src paths.
+All supplied sample and playlist links are retained. Some supplied playlist IDs
+look abbreviated; check those destinations before sharing with employers.
+The resume path remains Tyler-Angerbauer-Resume (6).pdf; newsletter remains
+UniverseNewsletter.pdf. Update paths if your actual uploaded names differ.
+
+Instagram/Facebook may restrict playback by post privacy, embedding settings,
+login or browser restrictions. Both players have direct platform links below.
+A click loads the player; the visitor may need to press Play inside it.

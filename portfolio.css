@@ -34,3 +34,19 @@
   font-size: 0.85rem;
   text-align: center;
 }
+
+/* Less space below the introduction */
+.hero {
+  padding-bottom: 20px;
+}
+
+/* Tighter spacing around the broadcast reel */
+#reel {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Less space above Featured Work */
+#work {
+  padding-top: 20px;
+}
